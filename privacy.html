@@ -6,6 +6,7 @@
     <title>Política de privacidade — Douglas Ribeiro</title>
     <meta name="description" content="Como este site usa cookies, anúncios e dados de navegação.">
     <link rel="canonical" href="https://douglaspribeiro.github.io/privacy.html">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
@@ -32,12 +33,20 @@
             <p>O site é hospedado no GitHub Pages, que pode registrar endereços IP dos visitantes por motivos de segurança, conforme a <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">declaração de privacidade do GitHub</a>.</p>
 
             <h2>Seus direitos (LGPD)</h2>
-            <p>Para dúvidas ou solicitações sobre seus dados, entre em contato pelo e-mail TODO@exemplo.com.</p>
+            <p>Para dúvidas ou solicitações sobre seus dados, entre em contato pelo e-mail <a class="email" data-user="douglas.real" data-domain="gmail.com" href="#">(habilite o JavaScript para ver o e-mail)</a>.</p>
         </main>
 
         <footer>
             <a href="/">Início</a>
         </footer>
     </div>
+    <script>
+        // Monta o e-mail em runtime para não deixá-lo legível no HTML para robôs de spam.
+        document.querySelectorAll("a.email").forEach((a) => {
+            const address = `${a.dataset.user}@${a.dataset.domain}`;
+            a.href = `mailto:${address}`;
+            a.textContent = address;
+        });
+    </script>
 </body>
 </html>
