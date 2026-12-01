@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /maps/content/
+Disallow: /maps/tools/
 
 Sitemap: https://douglaspribeiro.github.io/sitemap.xml
 Sitemap: https://douglaspribeiro.github.io/maps/sitemap.xml
